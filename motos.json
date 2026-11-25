@@ -1,0 +1,47 @@
+[
+  {
+    "numero": "01",
+    "modelo": "Honda XR 250 Tornado",
+    "marca": "Honda",
+    "año": 2024,
+    "motor": "249 cc Monocilíndrico 4T",
+    "descripcion": "On-off road muy popular y confiable, ideal para tierra, ripio y uso mixto con suspensiones de largo recorrido.",
+    "imagen": "https://images.unomotos.com.ar/unomotos/motos/honda_tornado_250_2020_1.png"
+  },
+  {
+    "numero": "02",
+    "modelo": "Honda CB 300F Twister",
+    "marca": "Honda",
+    "año": 2024,
+    "motor": "293 cc Monocilíndrico",
+    "descripcion": "Naked urbana ágil con embrague antirrebote, iluminación full LED y frenos ABS de doble canal.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScFkNxhibWkXhdatF6tgi5c4Lr3ilQMmY2C-XqMQoaZugkcQlmjQcX9fvt&s=10"
+  },
+  {
+    "numero": "03",
+    "modelo": "Yamaha MT-03",
+    "marca": "Yamaha",
+    "año": 2025,
+    "motor": "321 cc Bicilíndrico",
+    "descripcion": "Deportiva naked de respuesta rápida en altas revoluciones, horquilla invertida y chasis liviano.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCDfbvBHv4TXFDlR4I3n9rIkKhb8Mto1Fr2xPATIB334tw-okw124T-R4&s=10"
+  },
+  {
+    "numero": "04",
+    "modelo": "Kawasaki Ninja 400",
+    "marca": "Kawasaki",
+    "año": 2024,
+    "motor": "399 cc Bicilíndrico",
+    "descripcion": "Deportiva liviana de postura accesible, entrega progresiva de potencia y excelente comportamiento en curvas.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgKA9HEDEmk1MVE0-Nj9CPRm3v8VO-Tz_ZtsJAJJUBrr6bRTBpEKA3qQE&s=10"
+  },
+  {
+    "numero": "05",
+    "modelo": "Benelli TRK 502X",
+    "marca": "Benelli",
+    "año": 2025,
+    "motor": "500 cc Bicilíndrico",
+    "descripcion": "Trail pensada para viajes largos y caminos irregulares, con tanque de gran capacidad y posición cómoda.",
+    "imagen": "https://aszisa.com.ar/wp-content/uploads/2025/10/moto-benelli-trk-502-x-4.jpg"
+  }
+]

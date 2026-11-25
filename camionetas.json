@@ -1,0 +1,47 @@
+[
+  {
+    "numero": "01",
+    "modelo": "Ford F-100",
+    "marca": "Ford",
+    "año": 1982,
+    "motor": "3.6 Max Econo / V8",
+    "descripcion": "Ícono histórico de las pick-ups, reconocida por su robustez estructural, capacidad de carga y presencia clásica.",
+    "imagen": "https://fotos.perfil.com/2019/09/28/trim/876/492/ford-f-100-785537.jpg"
+  },
+  {
+    "numero": "02",
+    "modelo": "Toyota Hilux SRX",
+    "marca": "Toyota",
+    "año": 2025,
+    "motor": "2.8 Turbodiesel 204 CV",
+    "descripcion": "Pick-up mediana con tracción 4x4, bloqueo de diferencial trasero y suspensión optimizada para trabajo y ruta.",
+    "imagen": "https://autotest.com.ar/wp-content/uploads/2024/11/Toyota-Hilux-SRX-2024-accion.jpg"
+  },
+  {
+    "numero": "03",
+    "modelo": "Ford Ranger Limited+",
+    "marca": "Ford",
+    "año": 2024,
+    "motor": "3.0 V6 Turbodiesel 250 CV",
+    "descripcion": "Pick-up equipada con caja automática de 10 velocidades, tablero digital y máximo torque en su segmento.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwwZjVSHPkwgcrDnDnXcWewgNdEp8tH8IZHrmCqB5TSH85neWPSVPco5k&s=10"
+  },
+  {
+    "numero": "04",
+    "modelo": "Chevrolet S10 Z71",
+    "marca": "Chevrolet",
+    "año": 2024,
+    "motor": "2.8 Duramax Turbodiesel",
+    "descripcion": "Pick-up con orientación off-road, detalles estéticos específicos y buena capacidad para caminos exigentes.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFJaTbvue48vKyUUK2KznUoRW9MTGgrAt81mheVtD9dOfSsVij6F3Nzaw&s=10"
+  },
+  {
+    "numero": "05",
+    "modelo": "Ram 1500 Rebel",
+    "marca": "Ram",
+    "año": 2025,
+    "motor": "3.0 Hurricane / V8",
+    "descripcion": "Pick-up full-size con enfoque todoterreno, interior amplio y alto confort de marcha tanto en ciudad como en campo.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53MTsde_YsWQg8V-L0m4TpucPtAnkl6giZb-RAlqLhQ&s=10"
+  }
+]

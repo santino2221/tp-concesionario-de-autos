@@ -1,0 +1,47 @@
+[
+  {
+    "numero": "01",
+    "modelo": "Chevrolet Camaro SS",
+    "marca": "Chevrolet",
+    "año": 2024,
+    "motor": "6.2 V8 461 CV",
+    "descripcion": "Muscle car de tracción trasera con motor V8 atmosférico, frenos Brembo y modos de manejo orientados a pista.",
+    "imagen": "https://cdn.asofix.com/companies/11c43970-a912-11eb-8eee-8b82f72dc3a3/products/th-1718124241869.CHEVROLET%20CAMARO%20SS%20L10-01.png"
+  },
+  {
+    "numero": "02",
+    "modelo": "Ford Mustang GT",
+    "marca": "Ford",
+    "año": 2025,
+    "motor": "5.0 V8 Coyote",
+    "descripcion": "Clásico deportivo americano con estética agresiva, caja automática de 10 marchas y sonido característico.",
+    "imagen": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/2024_Ford_Mustang_GT_Las_Vegas_2025_%28cropped%29.jpg/250px-2024_Ford_Mustang_GT_Las_Vegas_2025_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+  },
+  {
+    "numero": "03",
+    "modelo": "Peugeot 208 GT",
+    "marca": "Peugeot",
+    "año": 2024,
+    "motor": "1.0 Turbo 120 CV",
+    "descripcion": "Hatchback compacto con diseño deportivo, pantalla multimedia de 10 pulgadas y asistencias a la conducción.",
+    "imagen": "https://www.lanacion.com.ar/resizer/v2/el-peugeot-208-2025-tiene-el-frente-completamente-N7PPCJIHG5EWFFRAFTFQJY5WIE.jpg?auth=bb8c7c5b802167dd605199feda717946ee3c883562577390823eaede8bc02d7f&width=768&quality=70&smart=false"
+  },
+  {
+    "numero": "04",
+    "modelo": "Toyota Corolla SEG",
+    "marca": "Toyota",
+    "año": 2025,
+    "motor": "1.8 Híbrido",
+    "descripcion": "Sedán mediano referente en confiabilidad y bajo consumo gracias a su motorización híbrida autorrecargable.",
+    "imagen": "https://http2.mlstatic.com/D_NQ_NP_865370-MLA110955130077_042026-O.webp"
+  },
+  {
+    "numero": "05",
+    "modelo": "Volkswagen Golf GTI",
+    "marca": "Volkswagen",
+    "año": 2024,
+    "motor": "2.0 TSI Turbo",
+    "descripcion": "Hot hatch equilibrado entre uso diario y deportividad, con chasis ágil y respuesta rápida en aceleración.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN5h_GIFMZBT-5bziNjDs-ZBcPxGUxxxIrUDOU2ijiBtqlBg5C3H0UO5mn&s=10"
+  }
+]

@@ -43,5 +43,14 @@
     "motor": "2.0 TSI Turbo",
     "descripcion": "Hot hatch equilibrado entre uso diario y deportividad, con chasis ágil y respuesta rápida en aceleración.",
     "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN5h_GIFMZBT-5bziNjDs-ZBcPxGUxxxIrUDOU2ijiBtqlBg5C3H0UO5mn&s=10"
+  },
+  {
+    "numero": "06",
+    "modelo": "Nissan Skyline GT-R",
+    "marca": "Nissan",
+    "año": 1999,
+    "motor": "2.6 RB26DETT Twin-Turbo",
+    "descripcion": "Ícono deportivo japonés con tracción integral ATTESA E-TS, motor biturbo de seis cilindros en línea y enorme legado en pista y calle.",
+    "imagen": "https://www.univision.com/_next/image?url=https%3A%2F%2Fst1.uvnimg.com%2F21%2Fc2%2Fc690c4534fcb8e6f4c8343092809%2Fskyline-gt-r-v-spec-ii-2000-bnr34.jpg&w=1280&q=75"
   }
 ]

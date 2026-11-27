@@ -43,5 +43,15 @@
     "motor": "500 cc Bicilíndrico",
     "descripcion": "Trail pensada para viajes largos y caminos irregulares, con tanque de gran capacidad y posición cómoda.",
     "imagen": "https://aszisa.com.ar/wp-content/uploads/2025/10/moto-benelli-trk-502-x-4.jpg"
+    
+  },
+  {
+  "numero": "06",
+    "modelo": "Kawasaki Z900",
+    "marca": "Kawasaki",
+    "año": 2025,
+    "motor": "948 cc Tetracilíndrico en línea",
+    "descripcion": "Naked de alta cilindrada con diseño agresivo, modos de conducción, control de tracción y entrega contundente.",
+    "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS03auIQJpGD9yXSoiQxeaKI7HKzK1V9yHJ0d2gdJa2O9IcXMSRPNmS9Gg&s=10"
   }
 ]

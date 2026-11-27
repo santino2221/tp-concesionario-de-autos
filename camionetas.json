@@ -43,5 +43,14 @@
     "motor": "3.0 Hurricane / V8",
     "descripcion": "Pick-up full-size con enfoque todoterreno, interior amplio y alto confort de marcha tanto en ciudad como en campo.",
     "imagen": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ53MTsde_YsWQg8V-L0m4TpucPtAnkl6giZb-RAlqLhQ&s=10"
+  },
+  {
+    "numero": "06",
+    "modelo": "Ford F-250",
+    "marca": "Ford",
+    "año": 2024,
+    "motor": "Turbodiésel / V8 Heavy Duty",
+    "descripcion": "Pick-up de servicio pesado pensada para gran capacidad de carga, remolque exigente y chasis reforzado.",
+    "imagen": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/superduty/2026/general/2026_F-250_PLA_A01.png"
   }
 ]
